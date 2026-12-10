@@ -1,6 +1,6 @@
 <h1 align="center">Bonjour, je suis Emmanuel Ejiofor 👋</h1>
-<h3 align="center">Étudiant en 1ère année de BUT Informatique</h3>
-<p align="center">🔎 À la recherche d'une <b>alternance en développement logiciel ou réseaux</b> pour ma deuxième année.</p>
+<h3 align="center">Étudiant en 2ème année de BUT Informatique</h3>
+<p align="center">🔎 À la recherche d'un <b>stage en développement logiciel ou réseaux</b> pour ma deuxième année.</p>
 
 ---
 
